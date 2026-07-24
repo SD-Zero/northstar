@@ -4,6 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 import path from "path";
 
 export default defineConfig({
+  base: "/northstar/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
